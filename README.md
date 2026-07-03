@@ -4,7 +4,7 @@
 
 # R-Pro — Field App for HVAC & Refrigeration Technicians
 
-**Diagnose faults, scan nameplates & receipts, track service history, and run the office side — all offline, in 11 languages.**
+**Diagnose faults, scan nameplates & receipts, track service history, and run the office side — all offline, in 14 languages.**
 
 [**🌐 Open the app → www.r-pro.app**](https://www.r-pro.app) · [YouTube](https://www.youtube.com/@marketfreehq) · [Field Notes blog](https://rpro-fieldnotes.blogspot.com)
 
@@ -32,7 +32,7 @@ This repository is the public showcase for R-Pro. The app itself is a hosted pro
 - **🗂️ Service history** — per-customer and per-unit job records that sync across your devices.
 - **❄️ Refrigerant PT calculator** + inspection checklists.
 - **📴 Offline-first** — every feature works with no internet; data syncs when you're back online.
-- **🌍 11 languages.**
+- **🌍 14 languages.**
 
 ### R-Pro ERP — the office side
 
@@ -57,7 +57,7 @@ Field technicians and service businesses in **air conditioning, refrigeration, a
 
 ## Languages
 
-English · 한국어 · 中文 · 日本語 · Español · हिन्दी · Tiếng Việt · ไทย · Bahasa Indonesia · العربية · Português
+English · 한국어 · 中文 · 日本語 · Español · हिन्दी · Tiếng Việt · ไทย · Bahasa Indonesia · العربية · Português · Français · Italiano · Deutsch
 
 ## Also known as
 
